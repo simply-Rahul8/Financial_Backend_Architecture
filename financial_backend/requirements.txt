@@ -1,0 +1,9 @@
+fastapi
+sqlmodel
+passlib[bcrypt]
+bcrypt==3.2.2
+python-jose[cryptography]
+pytest
+httpx
+pydantic-settings
+python-multipart
